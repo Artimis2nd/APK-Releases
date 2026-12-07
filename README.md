@@ -18,6 +18,7 @@
 
 | แอป | เวอร์ชันล่าสุด | ลิงก์ดาวน์โหลดตรง |
 |---|---|---|
-| **Explore** (Web + FTP + สแกน QR) | `v0.6.0` | **[Explore-v0.6.0.apk](https://github.com/Artimis2nd/APK-Releases/releases/download/explore-v0.6.0/Explore-v0.6.0.apk)** |
+| **Explore** (Web + FTP + สแกน QR) | `v0.7.0` | **[Explore-v0.7.0.apk](https://github.com/Artimis2nd/APK-Releases/releases/download/explore-v0.7.0/Explore-v0.7.0.apk)** |
 
 > ในแอป **Explore** สามารถกดปุ่ม **ตรวจอัปเดต Explore** เพื่อเช็กและติดตั้งเวอร์ชันใหม่ทับของเดิมได้ทันทีโดยไม่ต้องออกนอกแอป
+
