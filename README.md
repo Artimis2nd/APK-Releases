@@ -18,8 +18,9 @@
 
 | แอป | เวอร์ชันล่าสุด | ลิงก์ดาวน์โหลดตรง |
 |---|---|---|
-| **Artimis Reminder** (จดจำของที่ซื้อ ที่เก็บ อะไหล่ และบิล) | `v1.3.0` | **[Artimis-Reminder-v1.3.0.apk](https://github.com/Artimis2nd/APK-Releases/releases/download/reminder-v1.3.0/Artimis-Reminder-v1.3.0.apk)** |
+| **Artimis Reminder** (จดจำของที่ซื้อ ที่เก็บ อะไหล่ และบิล) | `v1.4.0` | **[Artimis-Reminder-v1.4.0.apk](https://github.com/Artimis2nd/APK-Releases/releases/download/reminder-v1.4.0/Artimis-Reminder-v1.4.0.apk)** |
 | **Explore** (Web + FTP 2 ทาง + ถังขยะ `_Trash` + สแกน QR) | `v0.9.0` | **[Explore-v0.9.0.apk](https://github.com/Artimis2nd/APK-Releases/releases/download/explore-v0.9.0/Explore-v0.9.0.apk)** |
 
 > ทั้ง 2 แอปสามารถกดปุ่ม **ตรวจอัปเดต** ภายในแอปเพื่อดาวน์โหลดและติดตั้งเวอร์ชันใหม่ทับของเดิมได้ทันทีโดยไม่ต้องออกนอกแอป
+
 
